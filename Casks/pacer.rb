@@ -1,6 +1,6 @@
 cask "pacer" do
-  version "0.9.17"
-  sha256 "7de034e024d2b1367a42e66c6bcc9455e0644afe77ac3ccf98980b0789cf4d83"
+  version "0.9.18"
+  sha256 "c69ece98de4c8dd1eb7088051c42320840770e601a4a4f8d37da76706bd6afeb"
 
   url "https://github.com/EricAndrechek/Pacer/releases/download/v#{version}/Pacer-#{version}.dmg"
   name "Pacer"
